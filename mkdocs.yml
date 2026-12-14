@@ -34,6 +34,7 @@ nav:
       - Урок 1: solutions/01-reset-vector.md
       - Урок 2: solutions/02-build-and-run.md
 markdown_extensions:
+  - attr_list
   - admonition
   - pymdownx.details
   - pymdownx.superfences:
