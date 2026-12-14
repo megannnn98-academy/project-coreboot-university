@@ -1,10 +1,12 @@
 # Coreboot University
 
+**[Открыть онлайн-учебник →](https://megannnn98-academy.github.io/project-coreboot-university/)**
+
 Русскоязычный практический курс разработки системных прошивок x86.
 
 Первые два урока используют coreboot 26.09 и QEMU i440FX. Реальное оборудование не требуется. Это не перевод курса TianoCore: лабораторная работа №2 самостоятельно адаптирована по учебному сценарию Platform Build Lab (EDK II / OVMF).
 
-## Запуск учебника
+## Локальный запуск учебника
 
 ```bash
 python -m venv .venv
