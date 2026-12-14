@@ -1,0 +1,47 @@
+site_name: Coreboot University
+site_url: https://megannnn98-academy.github.io/project-coreboot-university/
+repo_url: https://github.com/megannnn98-academy/project-coreboot-university
+repo_name: megannnn98-academy/project-coreboot-university
+edit_uri: edit/main/docs/
+site_description: Практический курс разработки системных прошивок
+theme:
+  name: material
+  language: ru
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-night
+        name: Тёмная тема
+    - scheme: slate
+      primary: indigo
+      accent: blue
+      toggle:
+        icon: material/weather-sunny
+        name: Светлая тема
+nav:
+  - Главная: index.md
+  - Модуль 1 — основы:
+      - 1. От питания до первой инструкции: lessons/01-reset-vector.md
+      - 2. Сборка и запуск: lessons/02-build-and-run.md
+  - Решения:
+      - Урок 1: solutions/01-reset-vector.md
+      - Урок 2: solutions/02-build-and-run.md
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
