@@ -117,7 +117,7 @@ git describe --tags --always
 
 ```bash
 git grep -n -i -E 'reset_vector|resetvector|0xfffffff0' -- src
-git grep -n -E 'bootblock_main|bootblock_c_entry' -- src/arch/x86 src/lib
+git grep -n -E 'bootblock_main|bootblock_c_entry' -- src/arch/x86 src/lib src/cpu/qemu-x86
 ```
 
 Результат первого поиска — кандидаты, а не готовый путь исполнения. Читай окружающие условия компиляции, правила линковки и код выбранной платформы.
