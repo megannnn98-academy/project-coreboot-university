@@ -34,6 +34,7 @@ nav:
       - 4. Устройства, PCI и devicetree: lessons/04-devices-and-devicetree.md
       - 5. Собственный payload: lessons/05-custom-payload.md
       - 6. ACPI и SMBIOS: lessons/06-acpi-and-smbios.md
+      - 7. Грузим Linux: lessons/07-booting-linux.md
   - Решения:
       - Урок 1: solutions/01-reset-vector.md
       - Урок 2: solutions/02-build-and-run.md
@@ -41,6 +42,7 @@ nav:
       - Урок 4: solutions/04-devices-and-devicetree.md
       - Урок 5: solutions/05-custom-payload.md
       - Урок 6: solutions/06-acpi-and-smbios.md
+      - Урок 7: solutions/07-booting-linux.md
 markdown_extensions:
   - attr_list
   - admonition
