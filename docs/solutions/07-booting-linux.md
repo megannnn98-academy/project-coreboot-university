@@ -77,6 +77,10 @@ Kernel panic - not syncing: Attempted to kill init! exitcode=0x00000000
 
 Это опыт для QEMU, а не готовое исправление coreboot. Функция общая для всех плат, и на настоящем железе дорога через IOAPIC может быть единственной рабочей.
 
+## Почему не работает `acpi=off`
+
+SeaBIOS пишет в логе `Using pmtimer, ioport 0xe408`, но в этом режиме `info pci` не показывает устройства 00:01.3, которому принадлежит этот порт. Мы проверили: если добавить в `.config` SeaBIOS строку `# CONFIG_PMTIMER is not set`, Linux загружается и с `acpi=off`, а все таблицы в `/sys/firmware/acpi/tables` пишет coreboot.
+
 ## Ответы
 
 1. Ядро занимает около 16 МиБ, микросхема — 4 МиБ. С микросхемой побольше это возможно, coreboot умеет запускать Linux как payload.
