@@ -354,6 +354,7 @@ git diff src/mainboard/emulation/qemu-i440fx > lab4.patch
 git reset -q src/mainboard/emulation/qemu-i440fx/edu.c
 git checkout src/mainboard/emulation/qemu-i440fx
 rm src/mainboard/emulation/qemu-i440fx/edu.c
+make -j"$(nproc)"
 ```
 
 ### Проверь себя
