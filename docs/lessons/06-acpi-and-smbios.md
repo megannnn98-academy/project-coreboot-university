@@ -42,7 +42,14 @@ flowchart LR
 
 ## 3. Payload-читатель
 
-Папка `payloads/lab6`. `Makefile` такой же, как в [уроке 5](05-custom-payload.md), меняется одно имя:
+Создай папку:
+
+```bash
+cd ~/firmware-labs/coreboot
+mkdir payloads/lab6
+```
+
+`Makefile` такой же, как в [уроке 5](05-custom-payload.md), меняется одно имя:
 
 ```make
 ## SPDX-License-Identifier: GPL-2.0-only
@@ -380,6 +387,14 @@ LAB: 0xfe98190 SSDT   208 COREv4 COREBOOT sum BAD
     - После исправления все суммы сходятся в обоих режимах.
     - По столбцу с автором ты определяешь, кто сделал таблицу.
     - Правки сохранены, исходники возвращены в исходное состояние.
+
+Сохранить, вернуть и пересобрать:
+
+```bash
+git diff src/acpi/acpi.c src/mainboard/emulation/qemu-i440fx > lab6.patch
+git checkout src/acpi/acpi.c src/mainboard/emulation/qemu-i440fx
+make -j"$(nproc)"
+```
 
 ### Проверь себя
 
