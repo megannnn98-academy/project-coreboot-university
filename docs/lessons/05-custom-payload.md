@@ -382,7 +382,7 @@ main
 4. Зачем в `printf` писать `%.*s` вместо `%s`?
 5. Чем payload отличается от ramstage?
 
-[Решение лабораторной](../solutions/05-custom-payload.md) · [К началу курса](../index.md)
+[Решение лабораторной](../solutions/05-custom-payload.md) · [Следующий урок](06-acpi-and-smbios.md) · [К началу курса](../index.md)
 
 ## Источники
 
