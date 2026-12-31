@@ -61,7 +61,7 @@ build/cbfstool lab5.rom add -n lab/message.txt -f message.txt -t raw
 			break;
 ```
 
-`break` здесь обязателен: без него после карты памяти сработает следующая ветка.
+`break` здесь обязателен: без него выполнение провалилось бы в следующую ветку. До запуска, впрочем, не дойдёт: `Makefile.payload` включает `-Wextra -Werror`, и компилятор остановится на `this statement may fall through`.
 
 ## Ответы
 
