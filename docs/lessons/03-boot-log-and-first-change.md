@@ -367,7 +367,7 @@ make -j"$(nproc)"
 4. Всегда ли строка с меткой ERROR объясняет, почему загрузка остановилась?
 5. Чем удобен `BOOT_STATE_INIT_ENTRY` по сравнению с правкой чужой функции?
 
-[Решение лабораторной](../solutions/03-boot-log-and-first-change.md) · [К началу курса](../index.md)
+[Решение лабораторной](../solutions/03-boot-log-and-first-change.md) · [Следующий урок](04-devices-and-devicetree.md) · [К началу курса](../index.md)
 
 ## Источники
 
