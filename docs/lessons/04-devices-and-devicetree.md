@@ -364,7 +364,7 @@ rm src/mainboard/emulation/qemu-i440fx/edu.c
 4. BAR записан, а устройство не отвечает. Что проверить первым?
 5. Почему адрес из лога нельзя вписать в драйвер?
 
-[Решение лабораторной](../solutions/04-devices-and-devicetree.md) · [К началу курса](../index.md)
+[Решение лабораторной](../solutions/04-devices-and-devicetree.md) · [Следующий урок](05-custom-payload.md) · [К началу курса](../index.md)
 
 ## Источники
 
