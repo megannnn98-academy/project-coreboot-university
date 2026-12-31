@@ -30,9 +30,11 @@ nav:
   - Модуль 1 — основы:
       - 1. От питания до первой инструкции: lessons/01-reset-vector.md
       - 2. Сборка и запуск: lessons/02-build-and-run.md
+      - 3. Лог загрузки и первая правка: lessons/03-boot-log-and-first-change.md
   - Решения:
       - Урок 1: solutions/01-reset-vector.md
       - Урок 2: solutions/02-build-and-run.md
+      - Урок 3: solutions/03-boot-log-and-first-change.md
 markdown_extensions:
   - attr_list
   - admonition

@@ -213,7 +213,7 @@ cp build/coreboot.rom coreinfo.rom
 4. Какой параметр QEMU выбирает прошивку?
 5. Почему coreinfo не запускает Linux?
 
-[Решение лабораторной](../solutions/02-build-and-run.md) · [К началу курса](../index.md)
+[Решение лабораторной](../solutions/02-build-and-run.md) · [Следующий урок](03-boot-log-and-first-change.md)
 
 ## Источники
 
