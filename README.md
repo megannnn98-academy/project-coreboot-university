@@ -24,9 +24,10 @@ mkdocs serve
 3. [Читаем загрузку и вносим первую правку](docs/lessons/03-boot-log-and-first-change.md).
 4. [Устройства, PCI и devicetree](docs/lessons/04-devices-and-devicetree.md).
 5. [Пишем собственный payload](docs/lessons/05-custom-payload.md).
+6. [Что прошивка рассказывает ОС: ACPI и SMBIOS](docs/lessons/06-acpi-and-smbios.md).
 
 Решения вынесены отдельно. Исходники сторонних проектов загружаются из их официальных репозиториев и не перепубликуются в этом проекте.
 
 ## Проверка
 
-Образ coreboot 26.09 с coreinfo собран и запущен в QEMU 8.2.2: coreinfo появляется на экране, вывод в уроках 3–5 взят из этого запуска. Собирали компилятором GCC 14.2 из Ubuntu (`CONFIG_ANY_TOOLCHAIN`), а не цепочкой coreboot, поэтому команда `make crossgcc-i386` из урока 2 и меню `menuconfig` не проверялись. Адреса и размеры в твоей сборке могут отличаться. Платформа упражнения — эмулятор, не ASUS M5A78L-M LX3.
+Образ coreboot 26.09 с coreinfo собран и запущен в QEMU 8.2.2: coreinfo появляется на экране, вывод в уроках 3–6 взят из этого запуска. Собирали компилятором GCC 14.2 из Ubuntu (`CONFIG_ANY_TOOLCHAIN`), а не цепочкой coreboot, поэтому команда `make crossgcc-i386` из урока 2 и меню `menuconfig` не проверялись. Адреса и размеры в твоей сборке могут отличаться. Платформа упражнения — эмулятор, не ASUS M5A78L-M LX3.

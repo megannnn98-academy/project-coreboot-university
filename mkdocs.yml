@@ -33,12 +33,14 @@ nav:
       - 3. Лог загрузки и первая правка: lessons/03-boot-log-and-first-change.md
       - 4. Устройства, PCI и devicetree: lessons/04-devices-and-devicetree.md
       - 5. Собственный payload: lessons/05-custom-payload.md
+      - 6. ACPI и SMBIOS: lessons/06-acpi-and-smbios.md
   - Решения:
       - Урок 1: solutions/01-reset-vector.md
       - Урок 2: solutions/02-build-and-run.md
       - Урок 3: solutions/03-boot-log-and-first-change.md
       - Урок 4: solutions/04-devices-and-devicetree.md
       - Урок 5: solutions/05-custom-payload.md
+      - Урок 6: solutions/06-acpi-and-smbios.md
 markdown_extensions:
   - attr_list
   - admonition
